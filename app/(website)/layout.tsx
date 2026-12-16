@@ -9,14 +9,14 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://bmwhospital.org.pk"),
 
   title: {
-    default: "BMWH Hospital | Quality Healthcare",
+    default: "Bashir Memorial Welfare Hospital | Quality Healthcare",
     template: "%s | BMWH Hospital",
   },
 
   description:
-    "Visit BMWH Hospital for information about healthcare services, medical departments, diagnostic facilities, free treatment services, and donation opportunities.",
+    "Visit Bashir Memorial Welfare Hospital for information about healthcare services, medical departments, diagnostic facilities, free treatment services, and donation opportunities.",
 
-  applicationName: "BMWH Hospital",
+  applicationName: "Bashir Memorial Welfare Hospital",
 
   icons: {
     icon: [
@@ -32,10 +32,10 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_PK",
-    siteName: "BMWH Hospital",
-    title: "BMWH Hospital | Quality Healthcare",
+    siteName: "Bashir Memorial Welfare Hospital",
+    title: "Bashir Memorial Welfare Hospital | Quality Healthcare",
     description:
-      "Explore BMWH Hospital's healthcare services, medical departments, diagnostic facilities, and opportunities to support patients.",
+      "Explore Bashir Memorial Welfare Hospital's healthcare services, medical departments, diagnostic facilities, and opportunities to support patients.",
     images: [
       {
         url: "/og-image.jpg",
@@ -48,9 +48,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "BMWH Hospital | Quality Healthcare",
+    title: "Bashir Memorial Welfare Hospital | Quality Healthcare",
     description:
-      "Explore BMWH Hospital's healthcare services, medical departments, and diagnostic facilities.",
+      "Explore Bashir Memorial Welfare Hospital's healthcare services, medical departments, and diagnostic facilities.",
     images: ["/og-image.jpg"],
   },
 
@@ -104,7 +104,7 @@ const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
 
-  name: "BMWH Hospital",
+  name: "Bashir Memorial Welfare Hospital",
 
    "alternateName": [
     "BMWH",
@@ -128,7 +128,7 @@ export default function WebsiteLayout({
 
       <Footer />
       <SocialMediaFab />
-      <BackToTop />
+      {/* <BackToTop /> */}
 
       {/* Hospital Structured Data */}
       <script

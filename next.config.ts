@@ -21,8 +21,9 @@ const nextConfig: NextConfig = {
   // allowedDevOrigins: ['192.168.18.47'],
   serverExternalPackages: ["@ngrok/ngrok"],
 
-  allowedDevOrigins: ["poet-thigh-capitol.ngrok-free.dev",'192.168.18.50'],
+  // allowedDevOrigins: ["poet-thigh-capitol.ngrok-free.dev",'192.168.18.50'],
   // allowedDevOrigins: ['192.168.18.50'],
+  allowedDevOrigins: ['192.168.18.45'],
 };
 
 export default nextConfig;
